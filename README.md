@@ -3,6 +3,9 @@
 Автоматический GUI-установщик русского перевода для клиента **Tabula Rasa 1.16.5.0**.  
 Сборка и установщик: **walex** (`https://github.com/walex93`).
 
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/27efa25c-7f85-4bd1-bcde-64d7c764c952" />
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/7726d410-0329-47ce-a604-4883bacf48ac" />
+
 ## Что делает установщик
 
 - Проверяет наличие `data\game.zip` и `data\xml\Tabula_Rasa_UI_EXPORT.xml` в папке клиента.
