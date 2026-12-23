@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.zip
+*.ru_bak
+*.ru_tmp
+dist_build/
+dist_exe/
+release_staging/
+cache_en_ru.json
+.env
